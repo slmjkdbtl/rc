@@ -1,0 +1,12 @@
+#!/bin/sh
+# find out the big voice memos
+
+dir="$HOME/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings"
+
+echo "$dir"
+find "$dir" -type f -print0 |
+	xargs -0 stat -f '%z %N' |
+	sort -nr |
+	numfmt --field=1 --to=iec |
+	sed "s|$dir/||" |
+	head --lines 16

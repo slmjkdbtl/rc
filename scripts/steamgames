@@ -1,0 +1,36 @@
+#!/usr/bin/env bun
+// get all steam games
+
+const API_KEY = Bun.env["STEAM_API_KEY"]
+const ID = Bun.env["STEAM_ID"]
+
+if (!API_KEY) {
+	console.error("STEAM_API_KEY not found in env!")
+	process.exit(1)
+}
+
+if (!ID) {
+	console.error("STEAM_ID not found in env!")
+	process.exit(1)
+}
+
+const params = new URLSearchParams({
+	"key": API_KEY,
+	"steamid": ID,
+	"include_appinfo": true,
+	"include_played_free_games": true,
+	"format": "json",
+})
+
+const res = await fetch(`https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?` + params)
+const data = await res.json()
+
+const games = data.response.games.map((g) => {
+	return {
+		name: g.name,
+		id: g.appid,
+		playtime: g.playtime_forever,
+	}
+})
+
+console.log(JSON.stringify(games, null, 2))

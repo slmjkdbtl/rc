@@ -193,7 +193,7 @@ curl ifconfig.co
 du -chs ./* .* | sort -h
 
 # expose a local port
-cloudflared tunnel --url localhost:3000
+cloudflared tunnel --url http://localhost:3000
 bore local 8000 --to bore.pub
 
 # notify
@@ -251,6 +251,12 @@ done
 # convert color profile to sRGB
 sips --matchTo "/System/Library/ColorSync/Profiles/sRGB Profile.icc" input.png --out output.png
 magick input.png  -colorspace sRGB output.png
+
+# read qr code
+zbarimg qr.png
+
+# generate qr code
+qrencode "http://example.com/" -s 16 -o - | magick - -transparent white -trim "qr.png"
 
 # get font name
 fc-scan --format "%{family}\n" font.ttf

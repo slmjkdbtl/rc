@@ -5,14 +5,14 @@ echo > .ffconcat.txt
 
 for file in "$@"; do
 	ext=${file##*.}
-	echo file \'$file\' >> .ffconcat.txt
+	printf "file '%s'\n" "$file" >> .ffconcat.txt
 done
 
 ffmpeg \
 	-hide_banner \
 	-f concat \
-	-i .ffconcat.txt \
 	-safe 0 \
+	-i .ffconcat.txt \
 	-c copy \
 	"ffconcat.$ext"
 rm .ffconcat.txt

@@ -294,6 +294,9 @@ CLI
   rlwrap
     https://github.com/hanslub42/rlwrap/
 
+  cpulimit
+    https://github.com/opsengine/cpulimit/
+
   amfora
     https://github.com/makeworld-the-better-one/amfora/
 
@@ -486,11 +489,8 @@ GUI
   Arc
     https://arc.net/
 
-  Tor
-    https://www.torproject.org/
-
   ImageOptim
-    https://imageoptim.com/mac/
+    https://imageoptim.com/
 
   Transmit
     https://panic.com/transmit/
@@ -527,6 +527,12 @@ GUI
 
   Little Snitch Mini
     https://www.obdev.at/products/littlesnitch-mini/
+
+  Vorssaint
+    https://vorssaint.com/
+
+  System Data Unpacked
+    https://macos-sysdata.yigitech.dev/
 
   UTM
     https://getutm.app/
@@ -618,26 +624,20 @@ GUI
   Mini vMac
     https://www.gryphel.com/c/minivmac/
 
-  MuseScore
-    https://musescore.org/
-
   Kiwix
     https://kiwix.org/
 
   MacPacker
     https://macpacker.app/
 
-  LinearMouse
-    https://linearmouse.app/
-
   AutoClicker
     https://github.com/othyn/macos-auto-clicker
 
-  Google Earth
-    https://www.google.com/earth/
-
   Keyboard Maestro
     https://www.keyboardmaestro.com/
+
+  VTracer
+    https://vtracer.visioncortex.org/
 
   MultiPatch
     https://projects.sappharad.com/multipatch/
@@ -720,9 +720,6 @@ GUI
   NetEase Music
     https://music.163.com/
 
-  Spotify
-    https://www.spotify.com/
-
   AppCleaner
     http://freemacsoft.net/appcleaner/
 
@@ -735,14 +732,8 @@ GUI
   OBS
     https://obsproject.com/
 
-  Konty
-    https://konty.app/
-
   Stellarium
     https://stellarium.org
-
-  Etcher
-    https://balena.io/etcher
 
   Pokemon Showdown
     https://pokemonshowdown.com/
@@ -816,9 +807,6 @@ GUI
   Polyphone
     https://www.polyphone.io/
 
-  SoundThread
-    https://github.com/j-p-higgins/SoundThread/
-
   FartScrollLid
     https://github.com/iannuttall/fartscroll-lid/
 
@@ -885,8 +873,8 @@ IOS
   Saily
     https://saily.com/
 
-  Tello
-    https://tello.com/
+  play_music_theory
+    https://playmusictheory.net/
 
   iRealPro
     https://www.irealpro.com/
@@ -896,9 +884,6 @@ IOS
 
   SunVox
     https://www.warmplace.ru/soft/sunvox/
-
-  Notion
-    https://legacy.presonus.com/products/Notion
 
   Castle
     https://castle.xyz/
@@ -933,9 +918,6 @@ IOS
   Living Worlds
     http://pixfabrik.com/livingworlds/
 
-  Ableton Note
-    https://www.ableton.com/note/
-
   BitWiz
     https://kymatica.com/apps/bitwiz
 
@@ -968,9 +950,6 @@ BROWSER EXTENSIONS
 
   uBlock Origin
     https://ublockorigin.com/
-
-  Ad Speedup
-    https://www.adspeedup.com/
 
   Control Panel for YouTube
     https://jbscript.dev/control-panel-for-youtube/
@@ -1022,9 +1001,6 @@ BROWSER EXTENSIONS
 
   Wappalyzer
     https://www.wappalyzer.com/
-
-  Edit Anything
-    https://chromewebstore.google.com/detail/edit-anything/kgkhambjbahgejgoaefmekdchedkihln
 
   ARIA Devtools
     https://github.com/ziolko/aria-devtools/
@@ -1138,6 +1114,9 @@ FONTS
 
   Inconsolata
     https://levien.com/type/myfonts/inconsolata.html
+
+  koko
+    https://kokoscript.com/fonts.html
 
   Kitchen Sink
     https://polyducks.itch.io/kitchen-sink-textmode-font/
