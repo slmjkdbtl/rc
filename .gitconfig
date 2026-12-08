@@ -12,6 +12,7 @@
 	dlog = log -p
 	commitf = commit --amend --no-edit
 	uncommit = reset --soft HEAD~1
+	unadd = restore --staged .
 	conflicts = ! git --no-pager diff --name-only --diff-filter=U
 	bdiff = ! git --no-pager diff --name-only
 	prev = checkout HEAD~1

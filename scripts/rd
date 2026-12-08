@@ -156,6 +156,7 @@ async function execRemote(cmd, opts: ExecRemoteOpts = {}) {
 	return await $`ssh ${opts.interactive ? "-t" : ""} ${SSH_HOST} '${cmd}'`
 }
 
+// TODO: not working
 async function pull(gid) {
 	const job = await call("aria2.tellStatus", [gid])
 	const zipCmd = `cd ${job.dir} && zip -r "${gid}.zip" ${job.files.map((f) => `"${path.relative(job.dir, f.path)}"`).join(" ")}`
